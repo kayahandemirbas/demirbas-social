@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robo Halı Destek</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sakin, güven veren, net
+   IDEA: halı etiketi — bir halının arkasındaki dokuma etiketi gibi sade bir kart
+   PICTURE: üstte kodla çizilmiş küçük halı + robot
+   COLOUR: halı kırmızısı #9a1e22, lacivert #13204a, krem zemin
+   TYPE: Schibsted Grotesk; LAYOUT: tek sütun, başlık, resim, bölümler */
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ec,#14121a);--ink:light-dark(#1c1a22,#efe9de);--red:light-dark(#9a1e22,#e0605a);--navy:light-dark(#13204a,#9fb3ff);--rule:light-dark(#e3d8c4,#2d2a36)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px)}
+h1{font-size:clamp(34px,6vw,50px);line-height:1.05;margin:0 0 8px;font-weight:800;text-wrap:balance}
+.sub{color:var(--navy);font-weight:600;margin:0 0 28px}
+.pic{width:100%;height:auto;display:block;margin:6px 0 34px}
+h2{font-size:24px;margin:40px 0 8px;color:var(--red)}
+section{border-top:2px solid var(--rule);padding-top:6px}
+.mail{font-weight:600;color:var(--navy)}
+.lang{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 20px}
+.lang a{color:var(--ink);border:2px solid var(--rule);border-radius:999px;padding:8px 16px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.lang a:focus-visible{outline:3px solid var(--red)}
+small{color:color-mix(in srgb,var(--ink) 65%,transparent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Robo Halı</h1>
+<p class="sub">Masaüstü robot süpürge · Destek ve gizlilik</p>
+<nav class="lang"><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
+<svg class="pic" viewBox="0 0 720 260" role="img" aria-label="Halı ve robot süpürge">
+  <defs><radialGradient id="rb" cx="40%" cy="35%"><stop offset="0" stop-color="#fff"/><stop offset=".65" stop-color="#eeeef0"/><stop offset="1" stop-color="#c7c8cc"/></radialGradient></defs>
+  <g stroke="#e8dcc3" stroke-width="2">
+    <path d="M110 40v180M118 40v180M126 40v180M574 40v180M582 40v180M590 40v180" opacity=".9"/>
+  </g>
+  <rect x="130" y="30" width="440" height="200" fill="#5a0c10"/>
+  <rect x="140" y="40" width="420" height="180" fill="#f1e6cd"/>
+  <rect x="166" y="64" width="368" height="132" fill="#9a1e22"/>
+  <g fill="#13204a"><polygon points="350,74 412,130 350,186 288,130"/></g>
+  <g fill="#f1e6cd"><polygon points="350,96 390,130 350,164 310,130"/></g>
+  <circle cx="350" cy="130" r="14" fill="#c8922f"/>
+  <g fill="#13204a"><circle cx="166" cy="64" r="26"/><circle cx="534" cy="64" r="26"/><circle cx="166" cy="196" r="26"/><circle cx="534" cy="196" r="26"/></g>
+  <ellipse cx="640" cy="214" rx="56" ry="14" fill="#000" opacity=".18"/>
+  <circle cx="636" cy="182" r="54" fill="url(#rb)" stroke="#9a9ca2" stroke-width="3"/>
+  <circle cx="636" cy="182" r="20" fill="#101318"/><circle cx="630" cy="176" r="6" fill="#fff" opacity=".85"/>
+  <circle cx="676" cy="182" r="3.5" fill="#3be07a"/>
+</svg>
+
+<section id="tr">
+<h2>Destek</h2>
+<p>Robo Halı ile ilgili soru, öneri ya da sorun bildirimi için yazabilirsin. Genellikle 2 iş günü içinde dönüş yapılır.</p>
+<p>E-posta: <span class="mail">kayahandemirbas@gmail.com</span></p>
+<p><strong>Dosyalarım nerede?</strong> Robot topladığı dosyaları silmez; Masaüstü'ndeki "Halının Altı" klasörüne taşır. Menü çubuğundaki robot simgesinden "Hepsini Geri Getir" ile hepsini eski yerlerine döndürebilirsin.</p>
+<h2>Gizlilik politikası</h2>
+<p>Robo Halı hiçbir kişisel veri toplamaz, saklamaz ya da paylaşmaz. Hesap açma yoktur, reklam yoktur, analiz ya da takip aracı yoktur ve uygulama internete veri göndermez.</p>
+<p>Uygulama yalnızca senin seçtiğin Masaüstü klasörüne erişir; dosyaları bu klasör içindeki "Halının Altı" klasörüne taşır ve geri getirir. Bu işlemler tamamen senin Mac'inde gerçekleşir. Halı deseni olarak seçtiğin bir resim, yalnızca uygulamanın kendi klasöründe saklanır.</p>
+<p><small>Son güncelleme: 26 Kasım 2026 · Geliştirici: Kayahan Demirbaş</small></p>
+</section>
+
+<section id="en">
+<h2>Support</h2>
+<p>For questions, suggestions or bug reports about Robo Rug, write to <span class="mail">kayahandemirbas@gmail.com</span>. We usually reply within 2 business days.</p>
+<p><strong>Where are my files?</strong> The robot never deletes anything. It moves files into the "Halının Altı" (Under the Rug) folder on your Desktop. Use "Bring Everything Back" from the robot icon in the menu bar to restore them.</p>
+<h2>Privacy policy</h2>
+<p>Robo Rug does not collect, store or share any personal data. There is no account, no advertising, no analytics or tracking, and the app sends nothing over the internet.</p>
+<p>The app only accesses the Desktop folder you choose. It moves files into the "Halının Altı" folder inside it and back again, entirely on your Mac. An image you pick as a rug pattern is stored only in the app's own container.</p>
+<p><small>Last updated: 26 November 2026 · Developer: Kayahan Demirbaş</small></p>
+</section>
+</div>
+</body>
+</html>
